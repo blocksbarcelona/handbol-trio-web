@@ -1870,6 +1870,8 @@ main {
 }
 
 .social-hub-section {
+  position: relative;
+  z-index: 1;
   padding: 24px 0 30px;
   background: #fff;
 }

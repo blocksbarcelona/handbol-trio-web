@@ -1417,6 +1417,7 @@ export function App() {
           </section>
 
           {showCalendar && <CompleteCalendar selectedTeam={selectedTeam} language={language} />}
+          {pageView === "home" && <SocialHubSection language={language} />}
           <StandingsSection selectedTeam={selectedTeam} language={language} />
           {SHOW_RESULTS_SECTION && <ResultsSection language={language} />}
           <PersonSimpleThrow className="court-motif" size={420} weight="thin" aria-hidden="true" />
@@ -1426,7 +1427,6 @@ export function App() {
           <>
             <RecruitmentSection language={language} />
             <TeamSection language={language} />
-            <SocialHubSection language={language} />
           </>
         )}
         {pageView === "club" && <ClubPage language={language} />}

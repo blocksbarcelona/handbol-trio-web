@@ -24,7 +24,7 @@ The user selected ideation option 3: a club-wide weekly hub with a photographic 
 
 The user then asked to test the calendar directly below the existing homepage hero. The homepage hero should be roughly half its former height, may use smaller typography, must keep only the `Uneix-te a l’Equip` CTA, and must remove the hero-level calendar button. Keep `Calendari` in the top navigation and retain the calendar as its own section below the compact hero.
 
-The calendar is an insertion, not a replacement for the rest of the homepage. Preserve the recruitment, team, Actualitat/YouTube, contact, and footer sections after the new calendar/results block. The intended order is compact hero, calendar/results, recruitment, team, Actualitat, and contact/footer.
+The calendar is an insertion, not a replacement for the rest of the homepage. Preserve the Actualitat/YouTube, standings, recruitment, team, and contact/footer sections. The intended homepage order is compact hero, calendar/results, Actualitat/YouTube videos, standings, recruitment, team, and contact/footer.
 
 The calendar must use the complete real iSquad season dataset for all configured teams, not a few sample weeks. Every venue name must link to the Google Maps URL supplied by iSquad and open in a separate tab. The default view must show matches in the current Monday-to-Sunday week; before the season starts it falls back to the first available fixtures. Navigation is labelled by `Jornada` rather than ISO week number. The entire prototype, including the restored homepage sections, must switch locally between Catalan, Spanish, and English.
 
