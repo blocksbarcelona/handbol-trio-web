@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T17:05:22.266Z",
+  "generatedAt": "2026-11-29T19:05:44.805Z",
   "timezone": "Europe/Madrid",
   "clubName": "Club Handbol Montbui",
   "status": "pending_confirmation",
@@ -14,28 +14,28 @@
     {
       "teamId": "senior-masculi-tercera-b",
       "competitionTitle": "TERCERA CATALANA SÈNIOR MASCULINA - PRIMERA FASE - Grup B",
-      "fetchedAt": "2026-11-29T17:05:20.515Z",
+      "fetchedAt": "2026-11-29T19:05:43.188Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
       "matchesFound": 18
     },
     {
       "teamId": "senior-femeni-primera-a",
       "competitionTitle": "PRIMERA CATALANA SÈNIOR FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-11-29T17:05:21.036Z",
+      "fetchedAt": "2026-11-29T19:05:43.567Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
       "matchesFound": 30
     },
     {
       "teamId": "juvenil-femeni-segona-unic",
       "competitionTitle": "SEGONA CATALANA JUVENIL FEMENINA - FASE UNICA - Grup Únic",
-      "fetchedAt": "2026-11-29T17:05:21.478Z",
+      "fetchedAt": "2026-11-29T19:05:44.025Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
       "matchesFound": 12
     },
     {
       "teamId": "cadet-femeni-segona-a",
       "competitionTitle": "SEGONA CATALANA CADET FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-11-29T17:05:21.962Z",
+      "fetchedAt": "2026-11-29T19:05:44.520Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
       "matchesFound": 16
     }
@@ -142,20 +142,20 @@
         },
         {
           "position": 5,
-          "teamId": "215583",
-          "teamName": "HANDBOL GAVA (C)",
+          "teamId": "209618",
+          "teamName": "NUROIL CERDANYOLA JUNIOR",
           "isClub": false,
-          "points": 6,
-          "played": 8,
-          "won": 3,
+          "points": 8,
+          "played": 9,
+          "won": 4,
           "drawn": 0,
           "lost": 5,
-          "goalsFor": 254,
-          "goalsAgainst": 265,
-          "goalDiff": -11,
+          "goalsFor": 228,
+          "goalsAgainst": 228,
+          "goalDiff": 0,
           "form": [
-            "P",
             "G",
+            "P",
             "P",
             "P",
             "G"
@@ -163,19 +163,19 @@
         },
         {
           "position": 6,
-          "teamId": "201833",
-          "teamName": "B. M. PAU CASALS SABADELL",
+          "teamId": "215583",
+          "teamName": "HANDBOL GAVA (C)",
           "isClub": false,
-          "points": 6,
-          "played": 8,
-          "won": 3,
+          "points": 8,
+          "played": 9,
+          "won": 4,
           "drawn": 0,
           "lost": 5,
-          "goalsFor": 214,
-          "goalsAgainst": 264,
-          "goalDiff": -50,
+          "goalsFor": 288,
+          "goalsAgainst": 298,
+          "goalDiff": -10,
           "form": [
-            "P",
+            "G",
             "P",
             "P",
             "G",
@@ -205,22 +205,22 @@
         },
         {
           "position": 8,
-          "teamId": "209618",
-          "teamName": "NUROIL CERDANYOLA JUNIOR",
+          "teamId": "201833",
+          "teamName": "B. M. PAU CASALS SABADELL",
           "isClub": false,
           "points": 6,
-          "played": 8,
+          "played": 9,
           "won": 3,
           "drawn": 0,
-          "lost": 5,
-          "goalsFor": 208,
-          "goalsAgainst": 209,
-          "goalDiff": -1,
+          "lost": 6,
+          "goalsFor": 247,
+          "goalsAgainst": 298,
+          "goalDiff": -51,
           "form": [
+            "P",
+            "P",
             "G",
-            "P",
-            "P",
-            "P",
+            "G",
             "P"
           ]
         },
@@ -251,19 +251,19 @@
           "teamName": "CEH VENDRELL-JUNIOR",
           "isClub": false,
           "points": 2,
-          "played": 7,
+          "played": 8,
           "won": 1,
           "drawn": 0,
-          "lost": 6,
-          "goalsFor": 153,
-          "goalsAgainst": 216,
-          "goalDiff": -63,
+          "lost": 7,
+          "goalsFor": 172,
+          "goalsAgainst": 236,
+          "goalDiff": -64,
           "form": [
             "P",
             "G",
             "P",
             "P",
-            "G"
+            "P"
           ]
         }
       ]
@@ -381,10 +381,10 @@
           "goalsAgainst": 193,
           "goalDiff": 42,
           "form": [
+            "P",
+            "P",
+            "P",
             "G",
-            "P",
-            "P",
-            "P",
             "G"
           ]
         },
@@ -432,6 +432,27 @@
         },
         {
           "position": 8,
+          "teamId": "207140",
+          "teamName": "CLUB HANDBOL VILANOVA I LA GELTRU",
+          "isClub": false,
+          "points": 9,
+          "played": 10,
+          "won": 4,
+          "drawn": 1,
+          "lost": 5,
+          "goalsFor": 278,
+          "goalsAgainst": 286,
+          "goalDiff": -8,
+          "form": [
+            "E",
+            "P",
+            "G",
+            "P",
+            "G"
+          ]
+        },
+        {
+          "position": 9,
           "teamId": "225825",
           "teamName": "CH MONTBUI",
           "isClub": true,
@@ -452,7 +473,7 @@
           ]
         },
         {
-          "position": 9,
+          "position": 10,
           "teamId": "201445",
           "teamName": "HC PERELLO",
           "isClub": false,
@@ -470,27 +491,6 @@
             "G",
             "P",
             "G"
-          ]
-        },
-        {
-          "position": 10,
-          "teamId": "207140",
-          "teamName": "CLUB HANDBOL VILANOVA I LA GELTRU",
-          "isClub": false,
-          "points": 8,
-          "played": 10,
-          "won": 3,
-          "drawn": 2,
-          "lost": 5,
-          "goalsFor": 252,
-          "goalsAgainst": 262,
-          "goalDiff": -10,
-          "form": [
-            "P",
-            "E",
-            "P",
-            "G",
-            "P"
           ]
         },
         {
@@ -540,18 +540,18 @@
           "teamId": "215382",
           "teamName": "TARRAGONA HC",
           "isClub": false,
-          "points": 5,
+          "points": 4,
           "played": 8,
           "won": 2,
-          "drawn": 1,
-          "lost": 5,
-          "goalsFor": 154,
-          "goalsAgainst": 186,
-          "goalDiff": -32,
+          "drawn": 0,
+          "lost": 6,
+          "goalsFor": 178,
+          "goalsAgainst": 212,
+          "goalDiff": -34,
           "form": [
-            "G",
             "P",
             "G",
+            "P",
             "P",
             "P"
           ]
@@ -594,8 +594,8 @@
             "P",
             "P",
             "P",
-            "P",
-            "G"
+            "G",
+            "P"
           ]
         },
         {
