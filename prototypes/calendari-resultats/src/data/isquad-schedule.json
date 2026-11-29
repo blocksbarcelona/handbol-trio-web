@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T13:05:33.619Z",
+  "generatedAt": "2026-11-29T15:06:22.310Z",
   "timezone": "Europe/Madrid",
   "clubName": "Club Handbol Montbui",
   "status": "pending_confirmation",
@@ -14,28 +14,28 @@
     {
       "teamId": "senior-masculi-tercera-b",
       "competitionTitle": "TERCERA CATALANA SÈNIOR MASCULINA - PRIMERA FASE - Grup B",
-      "fetchedAt": "2026-11-29T13:05:31.881Z",
+      "fetchedAt": "2026-11-29T15:06:20.645Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
       "matchesFound": 18
     },
     {
       "teamId": "senior-femeni-primera-a",
       "competitionTitle": "PRIMERA CATALANA SÈNIOR FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-11-29T13:05:32.386Z",
+      "fetchedAt": "2026-11-29T15:06:21.127Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
       "matchesFound": 30
     },
     {
       "teamId": "juvenil-femeni-segona-unic",
       "competitionTitle": "SEGONA CATALANA JUVENIL FEMENINA - FASE UNICA - Grup Únic",
-      "fetchedAt": "2026-11-29T13:05:32.848Z",
+      "fetchedAt": "2026-11-29T15:06:21.565Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
       "matchesFound": 12
     },
     {
       "teamId": "cadet-femeni-segona-a",
       "competitionTitle": "SEGONA CATALANA CADET FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-11-29T13:05:33.324Z",
+      "fetchedAt": "2026-11-29T15:06:22.032Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
       "matchesFound": 16
     }
@@ -104,18 +104,18 @@
           "teamName": "CH MONTBUI",
           "isClub": true,
           "points": 11,
-          "played": 7,
+          "played": 8,
           "won": 5,
           "drawn": 1,
-          "lost": 1,
-          "goalsFor": 211,
-          "goalsAgainst": 190,
-          "goalDiff": 21,
+          "lost": 2,
+          "goalsFor": 242,
+          "goalsAgainst": 225,
+          "goalDiff": 17,
           "form": [
-            "G",
             "G",
             "E",
             "G",
+            "P",
             "P"
           ]
         },
@@ -184,22 +184,22 @@
         },
         {
           "position": 7,
-          "teamId": "209512",
-          "teamName": "CLUB HANDBOL RIPOLLET",
+          "teamId": "219076",
+          "teamName": "CH SALOU SENIOR MAS",
           "isClub": false,
           "points": 6,
-          "played": 10,
+          "played": 9,
           "won": 3,
           "drawn": 0,
-          "lost": 7,
-          "goalsFor": 298,
-          "goalsAgainst": 363,
-          "goalDiff": -65,
+          "lost": 6,
+          "goalsFor": 314,
+          "goalsAgainst": 301,
+          "goalDiff": 13,
           "form": [
             "P",
-            "P",
-            "P",
             "G",
+            "G",
+            "P",
             "G"
           ]
         },
@@ -226,23 +226,23 @@
         },
         {
           "position": 9,
-          "teamId": "219076",
-          "teamName": "CH SALOU SENIOR MAS",
+          "teamId": "209512",
+          "teamName": "CLUB HANDBOL RIPOLLET",
           "isClub": false,
-          "points": 4,
-          "played": 8,
-          "won": 2,
+          "points": 6,
+          "played": 10,
+          "won": 3,
           "drawn": 0,
-          "lost": 6,
-          "goalsFor": 279,
-          "goalsAgainst": 270,
-          "goalDiff": 9,
+          "lost": 7,
+          "goalsFor": 298,
+          "goalsAgainst": 363,
+          "goalDiff": -65,
           "form": [
             "P",
             "P",
+            "P",
             "G",
-            "G",
-            "P"
+            "G"
           ]
         },
         {
@@ -2625,9 +2625,13 @@
         "id": "225824",
         "name": "CH MONTBUI"
       },
-      "score": null,
+      "score": {
+        "home": 35,
+        "away": 31,
+        "status": "published"
+      },
       "scoreSource": [
-        "-"
+        "35 - 31"
       ],
       "round": {
         "number": 10,
