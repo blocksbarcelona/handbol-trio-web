@@ -147,6 +147,23 @@ function buildTeamNameMap(partidos) {
   return names;
 }
 
+function buildMaquetaUrl(competition, { view = "jornada", round, matchId } = {}) {
+  const params = new URLSearchParams({
+    v: view,
+    t: String(competition?.territorialId ?? "17"),
+    am: "0",
+    s: "1",
+    se: "0",
+    temp: "2627"
+  });
+  if (competition?.categoryId) params.set("cat", String(competition.categoryId));
+  if (competition?.competitionId) params.set("comp", String(competition.competitionId));
+  if (competition?.tournamentId) params.set("id", String(competition.tournamentId));
+  if (round != null) params.set("j", String(round));
+  if (matchId != null) params.set("partido", String(matchId));
+  return `${BETA_BASE_URL}#${params.toString()}`;
+}
+
 function parseStandings(standingsData, teamNames, team) {
   if (!standingsData?.filas?.length) return null;
   const rows = standingsData.filas
@@ -177,7 +194,7 @@ function parseStandings(standingsData, teamNames, team) {
     teamId: team.id,
     label: team.label,
     competition: team.competition,
-    sourceUrl: team.sourcePageUrl,
+    sourceUrl: buildMaquetaUrl(team.competition, { view: "clasificacion" }),
     rows
   };
 }
@@ -248,6 +265,7 @@ function parseTeamMatches(data, team) {
 
     matches.push({
       key: `${roundNumber ?? "x"}-${home.id}-${away.id}`,
+      matchId: item.id != null ? String(item.id) : null,
       home,
       away,
       score,
@@ -269,7 +287,11 @@ function parseTeamMatches(data, team) {
       warnings,
       source: {
         calendarUrl: team.calendarUrl,
-        pageUrl: team.sourcePageUrl
+        pageUrl: buildMaquetaUrl(team.competition, {
+          view: "jornada",
+          round: roundNumber,
+          matchId: item.id
+        })
       },
       configuredTeam: {
         id: team.id,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T17:06:33.837Z",
+  "generatedAt": "2026-12-05T19:52:29.757Z",
   "timezone": "Europe/Madrid",
   "clubName": "Club Handbol Montbui",
   "status": "pending_confirmation",
@@ -14,28 +14,28 @@
     {
       "teamId": "senior-masculi-tercera-b",
       "competitionTitle": "TERCERA CATALANA SÈNIOR MASCULINA - PRIMERA FASE - Grup B",
-      "fetchedAt": "2026-12-02T17:06:32.010Z",
+      "fetchedAt": "2026-12-05T19:52:27.508Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
       "matchesFound": 18
     },
     {
       "teamId": "senior-femeni-primera-a",
       "competitionTitle": "PRIMERA CATALANA SÈNIOR FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-12-02T17:06:32.582Z",
+      "fetchedAt": "2026-12-05T19:52:28.362Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
       "matchesFound": 30
     },
     {
       "teamId": "juvenil-femeni-segona-unic",
       "competitionTitle": "SEGONA CATALANA JUVENIL FEMENINA - FASE UNICA - Grup Únic",
-      "fetchedAt": "2026-12-02T17:06:33.055Z",
+      "fetchedAt": "2026-12-05T19:52:28.915Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
       "matchesFound": 12
     },
     {
       "teamId": "cadet-femeni-segona-a",
       "competitionTitle": "SEGONA CATALANA CADET FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-12-02T17:06:33.544Z",
+      "fetchedAt": "2026-12-05T19:52:29.444Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
       "matchesFound": 16
     }
@@ -54,21 +54,21 @@
         "competitionId": "211809",
         "tournamentId": "1038564"
       },
-      "sourceUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17",
+      "sourceUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=clasificacion&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564",
       "rows": [
         {
           "position": 1,
           "teamId": "211125",
           "teamName": "HANDBOL COOPERATIVA SANT BOI C",
           "isClub": false,
-          "points": 18,
-          "played": 9,
-          "won": 9,
+          "points": 20,
+          "played": 10,
+          "won": 10,
           "drawn": 0,
           "lost": 0,
-          "goalsFor": 343,
-          "goalsAgainst": 254,
-          "goalDiff": 89,
+          "goalsFor": 381,
+          "goalsAgainst": 284,
+          "goalDiff": 97,
           "form": [
             "G",
             "G",
@@ -104,13 +104,13 @@
           "teamName": "CH MONTBUI",
           "isClub": true,
           "points": 11,
-          "played": 8,
+          "played": 9,
           "won": 5,
           "drawn": 1,
-          "lost": 2,
-          "goalsFor": 242,
-          "goalsAgainst": 225,
-          "goalDiff": 17,
+          "lost": 3,
+          "goalsFor": 272,
+          "goalsAgainst": 263,
+          "goalDiff": 9,
           "form": [
             "G",
             "E",
@@ -121,38 +121,17 @@
         },
         {
           "position": 4,
-          "teamId": "201878",
-          "teamName": "CH SANT ANDREU DE LA BARCA B",
-          "isClub": false,
-          "points": 9,
-          "played": 9,
-          "won": 4,
-          "drawn": 1,
-          "lost": 4,
-          "goalsFor": 270,
-          "goalsAgainst": 255,
-          "goalDiff": 15,
-          "form": [
-            "P",
-            "E",
-            "P",
-            "P",
-            "P"
-          ]
-        },
-        {
-          "position": 5,
           "teamId": "209618",
           "teamName": "NUROIL CERDANYOLA JUNIOR",
           "isClub": false,
-          "points": 8,
-          "played": 9,
-          "won": 4,
+          "points": 10,
+          "played": 10,
+          "won": 5,
           "drawn": 0,
           "lost": 5,
-          "goalsFor": 228,
-          "goalsAgainst": 228,
-          "goalDiff": 0,
+          "goalsFor": 252,
+          "goalsAgainst": 250,
+          "goalDiff": 2,
           "form": [
             "G",
             "P",
@@ -162,18 +141,39 @@
           ]
         },
         {
+          "position": 5,
+          "teamId": "201878",
+          "teamName": "CH SANT ANDREU DE LA BARCA B",
+          "isClub": false,
+          "points": 9,
+          "played": 10,
+          "won": 4,
+          "drawn": 1,
+          "lost": 5,
+          "goalsFor": 285,
+          "goalsAgainst": 288,
+          "goalDiff": -3,
+          "form": [
+            "P",
+            "E",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
           "position": 6,
           "teamId": "215583",
           "teamName": "HANDBOL GAVA (C)",
           "isClub": false,
           "points": 8,
-          "played": 9,
+          "played": 10,
           "won": 4,
           "drawn": 0,
-          "lost": 5,
-          "goalsFor": 288,
-          "goalsAgainst": 298,
-          "goalDiff": -10,
+          "lost": 6,
+          "goalsFor": 310,
+          "goalsAgainst": 322,
+          "goalDiff": -12,
           "form": [
             "G",
             "P",
@@ -250,14 +250,14 @@
           "teamId": "225711",
           "teamName": "CEH VENDRELL-JUNIOR",
           "isClub": false,
-          "points": 2,
-          "played": 8,
-          "won": 1,
+          "points": 4,
+          "played": 9,
+          "won": 2,
           "drawn": 0,
           "lost": 7,
-          "goalsFor": 172,
-          "goalsAgainst": 236,
-          "goalDiff": -64,
+          "goalsFor": 205,
+          "goalsAgainst": 251,
+          "goalDiff": -46,
           "form": [
             "P",
             "G",
@@ -281,21 +281,21 @@
         "competitionId": "211803",
         "tournamentId": "1038568"
       },
-      "sourceUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17",
+      "sourceUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=clasificacion&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568",
       "rows": [
         {
           "position": 1,
           "teamId": "222447",
           "teamName": "CLUB HANDBOL SANT ANDREU",
           "isClub": false,
-          "points": 18,
-          "played": 9,
-          "won": 9,
+          "points": 20,
+          "played": 10,
+          "won": 10,
           "drawn": 0,
           "lost": 0,
-          "goalsFor": 309,
-          "goalsAgainst": 241,
-          "goalDiff": 68,
+          "goalsFor": 340,
+          "goalsAgainst": 253,
+          "goalDiff": 87,
           "form": [
             "G",
             "G",
@@ -432,6 +432,27 @@
         },
         {
           "position": 8,
+          "teamId": "225867",
+          "teamName": "CH LA SALLE MONTCADA B",
+          "isClub": false,
+          "points": 10,
+          "played": 9,
+          "won": 4,
+          "drawn": 2,
+          "lost": 3,
+          "goalsFor": 232,
+          "goalsAgainst": 218,
+          "goalDiff": 14,
+          "form": [
+            "E",
+            "G",
+            "E",
+            "G",
+            "P"
+          ]
+        },
+        {
+          "position": 9,
           "teamId": "207140",
           "teamName": "CLUB HANDBOL VILANOVA I LA GELTRU",
           "isClub": false,
@@ -452,7 +473,7 @@
           ]
         },
         {
-          "position": 9,
+          "position": 10,
           "teamId": "225825",
           "teamName": "CH MONTBUI",
           "isClub": true,
@@ -473,7 +494,7 @@
           ]
         },
         {
-          "position": 10,
+          "position": 11,
           "teamId": "201445",
           "teamName": "HC PERELLO",
           "isClub": false,
@@ -491,27 +512,6 @@
             "G",
             "P",
             "G"
-          ]
-        },
-        {
-          "position": 11,
-          "teamId": "225867",
-          "teamName": "CH LA SALLE MONTCADA B",
-          "isClub": false,
-          "points": 8,
-          "played": 8,
-          "won": 3,
-          "drawn": 2,
-          "lost": 3,
-          "goalsFor": 198,
-          "goalsAgainst": 203,
-          "goalDiff": -5,
-          "form": [
-            "E",
-            "G",
-            "E",
-            "G",
-            "P"
           ]
         },
         {
@@ -583,13 +583,13 @@
           "teamName": "CEH VENDRELL-EVOLUTION TIME",
           "isClub": false,
           "points": 2,
-          "played": 9,
+          "played": 10,
           "won": 1,
           "drawn": 0,
-          "lost": 8,
-          "goalsFor": 184,
-          "goalsAgainst": 266,
-          "goalDiff": -82,
+          "lost": 9,
+          "goalsFor": 196,
+          "goalsAgainst": 297,
+          "goalDiff": -101,
           "form": [
             "P",
             "P",
@@ -604,13 +604,13 @@
           "teamName": "CH SANT ANDREU DE LA BARCA",
           "isClub": false,
           "points": 0,
-          "played": 9,
+          "played": 10,
           "won": 0,
           "drawn": 0,
-          "lost": 9,
-          "goalsFor": 138,
-          "goalsAgainst": 262,
-          "goalDiff": -124,
+          "lost": 10,
+          "goalsFor": 153,
+          "goalsAgainst": 296,
+          "goalDiff": -143,
           "form": [
             "P",
             "P",
@@ -634,7 +634,7 @@
         "competitionId": "211814",
         "tournamentId": "1038691"
       },
-      "sourceUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17",
+      "sourceUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=clasificacion&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691",
       "rows": [
         {
           "position": 1,
@@ -796,7 +796,7 @@
         "competitionId": "211817",
         "tournamentId": "1038697"
       },
-      "sourceUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17",
+      "sourceUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=clasificacion&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697",
       "rows": [
         {
           "position": 1,
@@ -993,6 +993,7 @@
   "matches": [
     {
       "key": "1-225827-225951",
+      "matchId": "1601067",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -1026,7 +1027,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=1&partido=1601067"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -1051,6 +1052,7 @@
     },
     {
       "key": "1-225826-202754",
+      "matchId": "1606956",
       "home": {
         "id": "225826",
         "name": "CH MONTBUI"
@@ -1084,7 +1086,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=1&partido=1606956"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -1109,6 +1111,7 @@
     },
     {
       "key": "1-225825-204225",
+      "matchId": "1598317",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -1142,7 +1145,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=1&partido=1598317"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -1167,6 +1170,7 @@
     },
     {
       "key": "1-225824-219076",
+      "matchId": "1600069",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -1200,7 +1204,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=1&partido=1600069"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -1225,6 +1229,7 @@
     },
     {
       "key": "2-201988-225827",
+      "matchId": "1601071",
       "home": {
         "id": "201988",
         "name": "CEACA TARREGA"
@@ -1258,7 +1263,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=2&partido=1601071"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -1283,6 +1288,7 @@
     },
     {
       "key": "3-225825-207140",
+      "matchId": "1598333",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -1316,7 +1322,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=3&partido=1598333"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -1341,6 +1347,7 @@
     },
     {
       "key": "3-225824-201833",
+      "matchId": "1600079",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -1374,7 +1381,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=3&partido=1600079"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -1399,6 +1406,7 @@
     },
     {
       "key": "4-222242-225825",
+      "matchId": "1598334",
       "home": {
         "id": "222242",
         "name": "AMICS H.C."
@@ -1432,7 +1440,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=4&partido=1598334"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -1457,6 +1465,7 @@
     },
     {
       "key": "4-209512-225824",
+      "matchId": "1600080",
       "home": {
         "id": "209512",
         "name": "CLUB HANDBOL RIPOLLET"
@@ -1490,7 +1499,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=4&partido=1600080"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -1515,6 +1524,7 @@
     },
     {
       "key": "3-225826-201616",
+      "matchId": "1606962",
       "home": {
         "id": "225826",
         "name": "CH MONTBUI"
@@ -1548,7 +1558,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=3&partido=1606962"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -1573,6 +1583,7 @@
     },
     {
       "key": "4-225827-202396",
+      "matchId": "1601079",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -1606,7 +1617,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=4&partido=1601079"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -1631,6 +1642,7 @@
     },
     {
       "key": "4-201938-225826",
+      "matchId": "1606963",
       "home": {
         "id": "201938",
         "name": "HANDBOL BERGA"
@@ -1664,7 +1676,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=4&partido=1606963"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -1689,6 +1701,7 @@
     },
     {
       "key": "5-225824-209618",
+      "matchId": "1600089",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -1722,7 +1735,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=5&partido=1600089"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -1747,6 +1760,7 @@
     },
     {
       "key": "5-225825-215600",
+      "matchId": "1598349",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -1780,7 +1794,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=5&partido=1598349"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -1805,6 +1819,7 @@
     },
     {
       "key": "6-225867-225825",
+      "matchId": "1598350",
       "home": {
         "id": "225867",
         "name": "CH LA SALLE MONTCADA B"
@@ -1838,7 +1853,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=6&partido=1598350"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -1863,6 +1878,7 @@
     },
     {
       "key": "5-201460-225827",
+      "matchId": "1601083",
       "home": {
         "id": "201460",
         "name": "CH ASCO"
@@ -1896,7 +1912,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=5&partido=1601083"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -1921,6 +1937,7 @@
     },
     {
       "key": "7-225825-222407",
+      "matchId": "1598365",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -1954,7 +1971,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=7&partido=1598365"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -1979,6 +1996,7 @@
     },
     {
       "key": "7-225824-201878",
+      "matchId": "1600099",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -2012,7 +2030,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=7&partido=1600099"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -2037,6 +2055,7 @@
     },
     {
       "key": "6-225827-225720",
+      "matchId": "1601086",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -2070,7 +2089,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=6&partido=1601086"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -2095,6 +2114,7 @@
     },
     {
       "key": "6-225273-225826",
+      "matchId": "1606969",
       "home": {
         "id": "225273",
         "name": "CH PARETS"
@@ -2128,7 +2148,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=6&partido=1606969"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -2153,6 +2173,7 @@
     },
     {
       "key": "8-208298-225825",
+      "matchId": "1598366",
       "home": {
         "id": "208298",
         "name": "CLUB HANDBOL SANT LLORENÇ"
@@ -2186,7 +2207,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=8&partido=1598366"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -2211,6 +2232,7 @@
     },
     {
       "key": "8-225824-215583",
+      "matchId": "1600100",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -2244,7 +2266,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=8&partido=1600100"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -2269,6 +2291,7 @@
     },
     {
       "key": "9-201861-225824",
+      "matchId": "1600109",
       "home": {
         "id": "201861",
         "name": "BM BARBERÀ 'B'"
@@ -2302,7 +2325,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=9&partido=1600109"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -2327,6 +2350,7 @@
     },
     {
       "key": "7-222367-225827",
+      "matchId": "1601090",
       "home": {
         "id": "222367",
         "name": "MGC MUTUA HANDBOL RIBES ECOCLEAN"
@@ -2360,7 +2384,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=7&partido=1601090"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -2385,6 +2409,7 @@
     },
     {
       "key": "9-225825-215285",
+      "matchId": "1598381",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -2418,7 +2443,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=9&partido=1598381"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -2443,6 +2468,7 @@
     },
     {
       "key": "10-222437-225825",
+      "matchId": "1598382",
       "home": {
         "id": "222437",
         "name": "CH. SANT ESTEVE SESROVIRES-B"
@@ -2476,7 +2502,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=10&partido=1598382"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -2501,6 +2527,7 @@
     },
     {
       "key": "8-225826-225689",
+      "matchId": "1606976",
       "home": {
         "id": "225826",
         "name": "CH MONTBUI"
@@ -2534,7 +2561,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=8&partido=1606976"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -2559,6 +2586,7 @@
     },
     {
       "key": "8-225827-204131",
+      "matchId": "1601093",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -2592,7 +2620,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=8&partido=1601093"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -2617,6 +2645,7 @@
     },
     {
       "key": "10-219076-225824",
+      "matchId": "1600114",
       "home": {
         "id": "219076",
         "name": "CH SALOU SENIOR MAS"
@@ -2650,7 +2679,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=10&partido=1600114"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -2675,6 +2704,7 @@
     },
     {
       "key": "2-211125-225824",
+      "matchId": "1600070",
       "home": {
         "id": "211125",
         "name": "HANDBOL COOPERATIVA SANT BOI C"
@@ -2683,9 +2713,13 @@
         "id": "225824",
         "name": "CH MONTBUI"
       },
-      "score": null,
+      "score": {
+        "home": 38,
+        "away": 30,
+        "status": "published"
+      },
       "scoreSource": [
-        "-"
+        "38 - 30"
       ],
       "round": {
         "number": 2,
@@ -2704,7 +2738,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=2&partido=1600070"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -2729,6 +2763,7 @@
     },
     {
       "key": "2-215382-225825",
+      "matchId": "1598318",
       "home": {
         "id": "215382",
         "name": "TARRAGONA HC"
@@ -2758,7 +2793,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=2&partido=1598318"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -2783,6 +2818,7 @@
     },
     {
       "key": "6-225711-225824",
+      "matchId": "1600090",
       "home": {
         "id": "225711",
         "name": "CEH VENDRELL-JUNIOR"
@@ -2812,7 +2848,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=6&partido=1600090"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -2837,6 +2873,7 @@
     },
     {
       "key": "9-225717-225827",
+      "matchId": "1601097",
       "home": {
         "id": "225717",
         "name": "CLUB HANDBOL ALCARRÀS"
@@ -2866,7 +2903,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=9&partido=1601097"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -2891,6 +2928,7 @@
     },
     {
       "key": "11-225824-211125",
+      "matchId": "1600115",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -2920,7 +2958,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=11&partido=1600115"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -2945,6 +2983,7 @@
     },
     {
       "key": "11-225825-201445",
+      "matchId": "1598397",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -2974,7 +3013,7 @@
       "warnings": [],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=11&partido=1598397"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -2999,6 +3038,7 @@
     },
     {
       "key": "9-210119-225826",
+      "matchId": "1606981",
       "home": {
         "id": "210119",
         "name": "CLUB HANDBOL SANT LLORENÇ"
@@ -3031,7 +3071,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=9&partido=1606981"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -3056,6 +3096,7 @@
     },
     {
       "key": "10-225951-225827",
+      "matchId": "1601103",
       "home": {
         "id": "225951",
         "name": "TARRAGONA HC"
@@ -3088,7 +3129,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=10&partido=1601103"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -3113,6 +3154,7 @@
     },
     {
       "key": "10-202754-225826",
+      "matchId": "1606984",
       "home": {
         "id": "202754",
         "name": "CEACA TÀRREGA"
@@ -3145,7 +3187,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=10&partido=1606984"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -3170,6 +3212,7 @@
     },
     {
       "key": "12-201610-225825",
+      "matchId": "1598398",
       "home": {
         "id": "201610",
         "name": "C.HRAPID CORNELLA"
@@ -3202,7 +3245,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=12&partido=1598398"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -3227,6 +3270,7 @@
     },
     {
       "key": "12-201833-225824",
+      "matchId": "1600124",
       "home": {
         "id": "201833",
         "name": "B. M. PAU CASALS SABADELL"
@@ -3259,7 +3303,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=12&partido=1600124"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -3284,6 +3328,7 @@
     },
     {
       "key": "13-225825-217518",
+      "matchId": "1598413",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -3316,7 +3361,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=13&partido=1598413"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -3341,6 +3386,7 @@
     },
     {
       "key": "13-225824-209512",
+      "matchId": "1600125",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -3373,7 +3419,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=13&partido=1600125"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -3398,6 +3444,7 @@
     },
     {
       "key": "11-225827-201988",
+      "matchId": "1601107",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -3430,7 +3477,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=11&partido=1601107"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -3455,6 +3502,7 @@
     },
     {
       "key": "14-225825-222447",
+      "matchId": "1598414",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -3487,7 +3535,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=14&partido=1598414"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -3512,6 +3560,7 @@
     },
     {
       "key": "14-209618-225824",
+      "matchId": "1600134",
       "home": {
         "id": "209618",
         "name": "NUROIL CERDANYOLA JUNIOR"
@@ -3544,7 +3593,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=14&partido=1600134"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -3569,6 +3618,7 @@
     },
     {
       "key": "12-201616-225826",
+      "matchId": "1606990",
       "home": {
         "id": "201616",
         "name": "C.H. RAPID CORNELLA"
@@ -3601,7 +3651,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=12&partido=1606990"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -3626,6 +3676,7 @@
     },
     {
       "key": "15-219208-225825",
+      "matchId": "1598429",
       "home": {
         "id": "219208",
         "name": "C.E. TORTOSA-BIGMAT MAYOR"
@@ -3658,7 +3709,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=15&partido=1598429"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -3683,6 +3734,7 @@
     },
     {
       "key": "15-225824-225711",
+      "matchId": "1600135",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -3715,7 +3767,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=15&partido=1600135"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -3740,6 +3792,7 @@
     },
     {
       "key": "13-202396-225827",
+      "matchId": "1601115",
       "home": {
         "id": "202396",
         "name": "CLUB HANDBOL VILANOVA I LA GELTRU"
@@ -3772,7 +3825,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=13&partido=1601115"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -3797,6 +3850,7 @@
     },
     {
       "key": "13-225826-201938",
+      "matchId": "1606991",
       "home": {
         "id": "225826",
         "name": "CH MONTBUI"
@@ -3829,7 +3883,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=13&partido=1606991"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -3854,6 +3908,7 @@
     },
     {
       "key": "16-204225-225825",
+      "matchId": "1598437",
       "home": {
         "id": "204225",
         "name": "CHE-SANTS B"
@@ -3886,7 +3941,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=16&partido=1598437"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -3911,6 +3966,7 @@
     },
     {
       "key": "16-201878-225824",
+      "matchId": "1600144",
       "home": {
         "id": "201878",
         "name": "CH SANT ANDREU DE LA BARCA B"
@@ -3943,7 +3999,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=16&partido=1600144"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -3968,6 +4024,7 @@
     },
     {
       "key": "14-225827-201460",
+      "matchId": "1601119",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -4000,7 +4057,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=14&partido=1601119"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -4025,6 +4082,7 @@
     },
     {
       "key": "17-225825-215382",
+      "matchId": "1598438",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -4057,7 +4115,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=17&partido=1598438"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4082,6 +4140,7 @@
     },
     {
       "key": "17-215583-225824",
+      "matchId": "1600145",
       "home": {
         "id": "215583",
         "name": "HANDBOL GAVA (C)"
@@ -4114,7 +4173,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=17&partido=1600145"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -4139,6 +4198,7 @@
     },
     {
       "key": "18-207140-225825",
+      "matchId": "1598453",
       "home": {
         "id": "207140",
         "name": "CLUB HANDBOL VILANOVA I LA GELTRU"
@@ -4171,7 +4231,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=18&partido=1598453"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4196,6 +4256,7 @@
     },
     {
       "key": "18-225824-201861",
+      "matchId": "1600154",
       "home": {
         "id": "225824",
         "name": "CH MONTBUI"
@@ -4228,7 +4289,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3077&id_competicion=211809&id=1038564&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3077&comp=211809&id=1038564&j=18&partido=1600154"
       },
       "configuredTeam": {
         "id": "senior-masculi-tercera-b",
@@ -4253,6 +4314,7 @@
     },
     {
       "key": "15-225720-225827",
+      "matchId": "1601122",
       "home": {
         "id": "225720",
         "name": "HANDBOL AGRAMUNT"
@@ -4285,7 +4347,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=15&partido=1601122"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -4310,6 +4372,7 @@
     },
     {
       "key": "15-225826-225273",
+      "matchId": "1606997",
       "home": {
         "id": "225826",
         "name": "CH MONTBUI"
@@ -4342,7 +4405,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=15&partido=1606997"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -4367,6 +4430,7 @@
     },
     {
       "key": "19-225825-222242",
+      "matchId": "1598454",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -4399,7 +4463,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=19&partido=1598454"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4424,6 +4488,7 @@
     },
     {
       "key": "16-225827-222367",
+      "matchId": "1601126",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -4456,7 +4521,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=16&partido=1601126"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -4481,6 +4546,7 @@
     },
     {
       "key": "20-215600-225825",
+      "matchId": "1598469",
       "home": {
         "id": "215600",
         "name": "CEH VENDRELL-EVOLUTION TIME"
@@ -4513,7 +4579,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=20&partido=1598469"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4538,6 +4604,7 @@
     },
     {
       "key": "17-204131-225827",
+      "matchId": "1601129",
       "home": {
         "id": "204131",
         "name": "HANDBOL BERGA"
@@ -4570,7 +4637,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=17&partido=1601129"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -4595,6 +4662,7 @@
     },
     {
       "key": "17-225689-225826",
+      "matchId": "1607004",
       "home": {
         "id": "225689",
         "name": "HANDBOL TERRASSA - CREU ALTA SABADELL"
@@ -4627,7 +4695,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=17&partido=1607004"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -4652,6 +4720,7 @@
     },
     {
       "key": "21-225825-225867",
+      "matchId": "1598470",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -4684,7 +4753,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=21&partido=1598470"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4709,6 +4778,7 @@
     },
     {
       "key": "18-225827-225717",
+      "matchId": "1601133",
       "home": {
         "id": "225827",
         "name": "CH MONTBUI"
@@ -4741,7 +4811,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3080&id_competicion=211817&id=1038697&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3080&comp=211817&id=1038697&j=18&partido=1601133"
       },
       "configuredTeam": {
         "id": "cadet-femeni-segona-a",
@@ -4766,6 +4836,7 @@
     },
     {
       "key": "18-225826-210119",
+      "matchId": "1607009",
       "home": {
         "id": "225826",
         "name": "CH MONTBUI"
@@ -4798,7 +4869,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3078&id_competicion=211814&id=1038691&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3078&comp=211814&id=1038691&j=18&partido=1607009"
       },
       "configuredTeam": {
         "id": "juvenil-femeni-segona-unic",
@@ -4823,6 +4894,7 @@
     },
     {
       "key": "22-222407-225825",
+      "matchId": "1598485",
       "home": {
         "id": "222407",
         "name": "HANDBOL CLARET - GRACIA"
@@ -4855,7 +4927,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=22&partido=1598485"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4880,6 +4952,7 @@
     },
     {
       "key": "23-225825-208298",
+      "matchId": "1598486",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -4912,7 +4985,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=23&partido=1598486"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4937,6 +5010,7 @@
     },
     {
       "key": "24-215285-225825",
+      "matchId": "1598501",
       "home": {
         "id": "215285",
         "name": "MOLINS de Q-HANDBOL MOLINS"
@@ -4969,7 +5043,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=24&partido=1598501"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -4994,6 +5068,7 @@
     },
     {
       "key": "25-225825-222437",
+      "matchId": "1598502",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -5026,7 +5101,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=25&partido=1598502"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -5051,6 +5126,7 @@
     },
     {
       "key": "26-201445-225825",
+      "matchId": "1598517",
       "home": {
         "id": "201445",
         "name": "HC PERELLO"
@@ -5083,7 +5159,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=26&partido=1598517"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -5108,6 +5184,7 @@
     },
     {
       "key": "27-225825-201610",
+      "matchId": "1598518",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -5140,7 +5217,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=27&partido=1598518"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -5165,6 +5242,7 @@
     },
     {
       "key": "28-217518-225825",
+      "matchId": "1598533",
       "home": {
         "id": "217518",
         "name": "CH SANT ANDREU DE LA BARCA"
@@ -5197,7 +5275,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=28&partido=1598533"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -5222,6 +5300,7 @@
     },
     {
       "key": "29-222447-225825",
+      "matchId": "1598534",
       "home": {
         "id": "222447",
         "name": "CLUB HANDBOL SANT ANDREU"
@@ -5254,7 +5333,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=29&partido=1598534"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
@@ -5279,6 +5358,7 @@
     },
     {
       "key": "30-225825-219208",
+      "matchId": "1598549",
       "home": {
         "id": "225825",
         "name": "CH MONTBUI"
@@ -5311,7 +5391,7 @@
       ],
       "source": {
         "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
-        "pageUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_categoria=3076&id_competicion=211803&id=1038568&id_temp=2627&id_ambito=0&id_territorial=17"
+        "pageUrl": "https://resultadosbalonmano.isquad.es/maqueta/#v=jornada&t=17&am=0&s=1&se=0&temp=2627&cat=3076&comp=211803&id=1038568&j=30&partido=1598549"
       },
       "configuredTeam": {
         "id": "senior-femeni-primera-a",
