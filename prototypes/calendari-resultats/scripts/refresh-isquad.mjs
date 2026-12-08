@@ -250,9 +250,11 @@ function parseTeamMatches(data, team) {
       : roundDateText;
 
     const isConfirmed = Number(item.confirmada) === 1 || cleanText(item.estado).toLocaleLowerCase("es") === "finalizado";
-    const exactDate = isConfirmed ? parseIsoDatePart(item.fecha) : null;
+    const itemDate = parseIsoDatePart(item.fecha);
+    const isRescheduled = Boolean(itemDate && roundDate && itemDate !== roundDate);
+    const exactDate = (isConfirmed || isRescheduled) ? itemDate : null;
     const time = isConfirmed ? normalizeTime(item.fecha) : null;
-    const effectiveDate = exactDate ?? roundDate;
+    const effectiveDate = itemDate ?? roundDate;
 
     const venueName = cleanText(item.campo) || null;
     const venueUrl = buildMapsUrl(item.lat, item.lon, venueName, item.dir);
