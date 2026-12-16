@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-14T15:34:17.439Z",
+  "generatedAt": "2026-12-16T23:21:46.790Z",
   "timezone": "Europe/Madrid",
   "clubName": "Club Handbol Montbui",
   "status": "pending_confirmation",
@@ -14,28 +14,28 @@
     {
       "teamId": "senior-masculi-tercera-b",
       "competitionTitle": "TERCERA CATALANA SÈNIOR MASCULINA - PRIMERA FASE - Grup B",
-      "fetchedAt": "2026-12-14T15:34:15.841Z",
+      "fetchedAt": "2026-12-16T23:21:45.059Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038564&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3077&id_competicion=211809",
       "matchesFound": 18
     },
     {
       "teamId": "senior-femeni-primera-a",
       "competitionTitle": "PRIMERA CATALANA SÈNIOR FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-12-14T15:34:16.367Z",
+      "fetchedAt": "2026-12-16T23:21:45.581Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038568&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3076&id_competicion=211803",
       "matchesFound": 30
     },
     {
       "teamId": "juvenil-femeni-segona-unic",
       "competitionTitle": "SEGONA CATALANA JUVENIL FEMENINA - FASE UNICA - Grup Únic",
-      "fetchedAt": "2026-12-14T15:34:16.822Z",
+      "fetchedAt": "2026-12-16T23:21:46.052Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038691&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3078&id_competicion=211814",
       "matchesFound": 12
     },
     {
       "teamId": "cadet-femeni-segona-a",
       "competitionTitle": "SEGONA CATALANA CADET FEMENINA - PRIMERA FASE - Grup A",
-      "fetchedAt": "2026-12-14T15:34:17.143Z",
+      "fetchedAt": "2026-12-16T23:21:46.523Z",
       "calendarUrl": "https://resultadosbalonmano.isquad.es/calendario.php?seleccion=0&id=1038697&id_ambito=0&id_territorial=17&id_superficie=1&iframe=0&id_categoria=3080&id_competicion=211817",
       "matchesFound": 16
     }
@@ -306,6 +306,27 @@
         },
         {
           "position": 2,
+          "teamId": "204225",
+          "teamName": "CHE-SANTS B",
+          "isClub": false,
+          "points": 18,
+          "played": 12,
+          "won": 9,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 336,
+          "goalsAgainst": 281,
+          "goalDiff": 55,
+          "form": [
+            "G",
+            "G",
+            "G",
+            "P",
+            "G"
+          ]
+        },
+        {
+          "position": 3,
           "teamId": "222437",
           "teamName": "CH. SANT ESTEVE SESROVIRES-B",
           "isClub": false,
@@ -323,27 +344,6 @@
             "G",
             "G",
             "G"
-          ]
-        },
-        {
-          "position": 3,
-          "teamId": "204225",
-          "teamName": "CHE-SANTS B",
-          "isClub": false,
-          "points": 16,
-          "played": 11,
-          "won": 8,
-          "drawn": 0,
-          "lost": 3,
-          "goalsFor": 305,
-          "goalsAgainst": 265,
-          "goalDiff": 40,
-          "form": [
-            "G",
-            "G",
-            "G",
-            "G",
-            "P"
           ]
         },
         {
@@ -562,13 +562,13 @@
           "teamName": "CLUB HANDBOL SANT LLORENÇ",
           "isClub": false,
           "points": 4,
-          "played": 10,
+          "played": 11,
           "won": 2,
           "drawn": 0,
-          "lost": 8,
-          "goalsFor": 230,
-          "goalsAgainst": 286,
-          "goalDiff": -56,
+          "lost": 9,
+          "goalsFor": 246,
+          "goalsAgainst": 317,
+          "goalDiff": -71,
           "form": [
             "P",
             "P",
